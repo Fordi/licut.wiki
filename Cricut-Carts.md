@@ -25,10 +25,6 @@ A typical cartridge ("Cricut Sampler" seen here) contains an [ATmega16](http://w
 
 From the markings on the PCB, I would imagine that most cartridge hardware is identical. From a manufacturing perspective this is really smart. A single PCB design (Even if there are revisions) can be manufactured much cheaper in high quantities. When the PCB's arrive at the distribution center they can be programmed based on consumer demand, and just have a label applied.
 
-![image](https://user-images.githubusercontent.com/116676/171528914-5b7cfd99-36cc-4f13-bd03-cb8c0854740f.png)
-
-![image](https://user-images.githubusercontent.com/116676/171528920-86454ad8-30cc-4580-ae61-6f0920789ebc.png)
-
-![image](https://user-images.githubusercontent.com/116676/171528932-b02af9ff-b0a2-4982-95be-c641cf69544f.png)
+![image](https://user-images.githubusercontent.com/116676/171528914-5b7cfd99-36cc-4f13-bd03-cb8c0854740f.png) ![image](https://user-images.githubusercontent.com/116676/171528920-86454ad8-30cc-4580-ae61-6f0920789ebc.png) ![image](https://user-images.githubusercontent.com/116676/171528932-b02af9ff-b0a2-4982-95be-c641cf69544f.png)
 
 The Cartridge PCB has the option of adding a Crystal and the complementary capacitors that would be required. Although these parts are not included by default. From the Lower left going up the left side the 4 and 5 from the bottom (Technically pins 7 & 8) on the surface mount component side they clearly go to two small pads (crystal footprint is actually on the backside of the PCB Y1) which then lead to C10 and C11 which are not populated then through a via to the ground plane on the backside of the board. End result is that the Microcontroller is using it's own internal oscillator.
