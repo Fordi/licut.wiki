@@ -86,3 +86,26 @@ The messages passed between the Cricut and the PC on the serial connection is pr
 A single command 0x40 can trigger a move or a cut (move with blade down) and groups of 4 of these commands strung together can trigger a simple curve cut (I'm guessing are 4 points that define a bezier curve at this point). All move/cut commands seem to use absolute positioning, as you can position the cut head anywhere on the mat and it will always return to the same position when issuing the same command (the simple move commands at least). The data of command 0x40 looks like it's encrypted using [XXTEA](https://en.wikipedia.org/wiki/XXTEA) or similar encryption.
 
 See the [Command 0x40 Protocol](./Command-0x40-Protocol) page for additional information on command 0x40 encoding.
+
+## Data examples
+
+Some examples of actual bytes sent and received. All values are in hex.
+
+Cricut Cake - these are the commands I've tested so far. Mat coordinates are returned as big-endian integers, perhaps unsigned. Here I got xmin=316, ymin=50, xmax=4962, ymax=4696:
+
+```
+Send: 04 14 00 00 00 00
+Recv: 04 00 01 00 01
+
+Send: 04 12 00 00 00 00
+Recv: 06 00 14 00 02 00 22
+
+Send: 04 11 00 00 00 00
+Recv: 08 01 3c 00 32 13 62 12 58
+
+Send: 04 18 00 00 00 00
+Recv: 38 00 01 00 21 43 72 69 63 75 74 28 52 29 20 43 
+      61 6b 65 20 42 61 73 69 63 73 00 00 00 00 00 00 
+      00 00 00 00 00 00 23 
+      !Cricut(R) Cake Basics
+```
