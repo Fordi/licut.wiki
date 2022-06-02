@@ -8,7 +8,7 @@ Currently, we're figuring out the details of how to control the Cricut from a PC
 
 # Please Contribute
 
-[Please Contribute](./Please-Contribute) information we would like to document the different model codes returned by the [Firmware] command. See Instructions [here](https://github.com/Fordi/licut/wiki/Please-Contribute).
+[Please Contribute](./Please-Contribute) information we would like to document the different model codes returned by the [Firmware](./Firmware-version) command. See Instructions [here](./Please-Contribute).
 
 Help document model behavioral differences [Cricut Cutting Standard](https://github.com/Fordi/licut/wiki/Cricut-Cutting-Standard).
 
