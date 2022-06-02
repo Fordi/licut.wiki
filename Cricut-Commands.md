@@ -84,3 +84,5 @@ The messages passed between the Cricut and the PC on the serial connection is pr
 * Command 0x40 (13 bytes) - Move/cut command, 4 byte reply, first 2 bytes of reply always seem to be 0x00
 
 A single command 0x40 can trigger a move or a cut (move with blade down) and groups of 4 of these commands strung together can trigger a simple curve cut (I'm guessing are 4 points that define a bezier curve at this point). All move/cut commands seem to use absolute positioning, as you can position the cut head anywhere on the mat and it will always return to the same position when issuing the same command (the simple move commands at least). The data of command 0x40 looks like it's encrypted using [XXTEA](https://en.wikipedia.org/wiki/XXTEA) or similar encryption.
+
+See the [Command 0x40 Protocol](./Command-0x40-Protocol) page for additional information on command 0x40 encoding.
