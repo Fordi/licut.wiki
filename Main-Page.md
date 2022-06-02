@@ -10,39 +10,39 @@ Currently, we're figuring out the details of how to control the Cricut from a PC
 
 [Please Contribute](https://github.com/Fordi/licut/wiki/Please-Contribute) information we would like to document the different model codes returned by the [Firmware] command. See Instructions [here](https://github.com/Fordi/licut/wiki/Please-Contribute).
 
-Help document model behavioral differences [Cricut Cutting Standard].
+Help document model behavioral differences [Cricut Cutting Standard](https://github.com/Fordi/licut/wiki/Cricut-Cutting-Standard).
 
 # Getting Started
 
 ## Cricut Hardware
 
-[First Generation Hardware]
+[First Generation Hardware](https://github.com/Fordi/licut/wiki/First-Generation-Hardware)
 
- * [Cricut Personal Hardware]
- * [Cricut Expressions Hardware]
+ * [Cricut Personal Hardware](https://github.com/Fordi/licut/wiki/Cricut-Personal-Hardware)
+ * [Cricut Expressions Hardware](https://github.com/Fordi/licut/wiki/Cricut-Expressions-Hardware)
 
-[Second Generation Hardware]
+[Second Generation Hardware](https://github.com/Fordi/licut/wiki/Second-Generation-Hardware)
 
- * [Cricut Mini Hardware]
- * [Cricut Expression 2 Hardware]
- * [Cricut Imagine Hardware]
- * [Cricut Carts]
+ * [Cricut Mini Hardware](https://github.com/Fordi/licut/wiki/Cricut-Mini-Hardware)
+ * [Cricut Expression 2 Hardware](https://github.com/Fordi/licut/wiki/Cricut-Expression-2-Hardware)
+ * [Cricut Imagine Hardware](https://github.com/Fordi/licut/wiki/Cricut-Imagine-Hardware)
+ * [Cricut Carts](https://github.com/Fordi/licut/wiki/Cricut-Carts)
 
 ## Cricut Communication
 
-[Cricut Communication Specs]
+[Cricut Communication Specs](https://github.com/Fordi/licut/wiki/Cricut-Communication-Specs)
 
-[Cricut Commands]
+[Cricut Commands](https://github.com/Fordi/licut/wiki/Cricut-Commands)
 
 ## Ongoing Research
 
-[To Explore]
+[To Explore](https://github.com/Fordi/licut/wiki/To-Explore)
 
-[Explored]
+[Explored](https://github.com/Fordi/licut/wiki/Explored)
 
 # Programming
 
- * [Setting Up Libcutter]
- * [CSharp]
- * [Python]
- * [C Linux]
+ * [Setting Up Libcutter](https://github.com/Fordi/licut/wiki/Setting-Up-Libcutter)
+ * [CSharp](https://github.com/Fordi/licut/wiki/CSharp)
+ * [Python](https://github.com/Fordi/licut/wiki/Python)
+ * [C Linux](https://github.com/Fordi/licut/wiki/C-Linux)
