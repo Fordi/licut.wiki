@@ -69,3 +69,18 @@ Units used are one Inch is 404 x 404 (roller x stylus). These units will be refe
 [Unknown Command]: ./Unknown-command
 [Move Command]: ./Move-command
 [Size Only Command]: ./Size-Only-Command
+
+## Old command page
+
+The messages passed between the Cricut and the PC on the serial connection is pretty simple. Each message starts with a single byte indicating the number of bytes in the packet, followed by a command # if it's a command, followed by data. These commands seem to form the basic command set:
+
+* Command 0x21 (4 bytes) - Start transaction, no reply
+* Command 0x22 (4 bytes) - Stop transaction (causes pen to lift if last move command was a cut), no reply
+* Command 0x14 (4 bytes) - Status request, 4 byte reply, last byte indicates if mat is loaded
+* Command 0x12 (4 bytes) - [Firmware version](./Firmware-version) request, 6 byte reply, last 4 bytes seem to be firmware version (v1.34 = 0x0001 0x0022), first 2 bytes may be model index
+* Command 0x18 (4 bytes) - Cartridge name request, 38 byte reply includes cartridge name as ASCII, may also include cartridge version information; first two-byte word is 0x0001 if cartridge is present, else 0x0000
+* Command 0x11 (4 bytes) - Mat bounds request, 8 byte reply, four two-byte words corresponding to x_min, y_min, x_max, and y_max, respectively
+* Command 0x81 (4 bytes) - Unsure, 4 byte reply, second byte is 0x28 if no cartridge is inserted, 0x00 if "George and Basic Shapes", and 0x20 otherwise (?)
+* Command 0x40 (13 bytes) - Move/cut command, 4 byte reply, first 2 bytes of reply always seem to be 0x00
+
+A single command 0x40 can trigger a move or a cut (move with blade down) and groups of 4 of these commands strung together can trigger a simple curve cut (I'm guessing are 4 points that define a bezier curve at this point). All move/cut commands seem to use absolute positioning, as you can position the cut head anywhere on the mat and it will always return to the same position when issuing the same command (the simple move commands at least). The data of command 0x40 looks like it's encrypted using [XXTEA](https://en.wikipedia.org/wiki/XXTEA) or similar encryption.
