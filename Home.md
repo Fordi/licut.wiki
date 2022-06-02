@@ -1,4 +1,4 @@
-> This is an archive of the [Cricut Hacking wiki](http://www.built-to-spec.com/cricutwiki/index.php?title=Main_Page) as pulled from the [Wayback Machine](https://web.archive.org/web/20130523072933/http://www.built-to-spec.com/cricutwiki/index.php?title=Main_Page).
+> This is an archive of the [Cricut Hacking wiki](http://www.built-to-spec.com/cricutwiki/index.php?title=Main_Page) (or as much of it as I could recover) as pulled from the [Wayback Machine](https://web.archive.org/web/20130523072933/http://www.built-to-spec.com/cricutwiki/index.php?title=Main_Page) and hand-translated to Github-flavored markdown.
 
 # Why hack the Cricut?
 
