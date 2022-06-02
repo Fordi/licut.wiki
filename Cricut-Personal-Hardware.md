@@ -1,6 +1,6 @@
 # Cricut Personal Hardware
 
-<aside style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
+<div style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
   <figure>
     <img src="https://user-images.githubusercontent.com/116676/171526982-ba3d006b-5c28-4fb4-b822-10fcd2c23b8d.png" style="width: 180px" />
     <figcaption>Cricut Personal with a cartridge loaded (no keyboard mat placed)</figcaption>
@@ -9,7 +9,7 @@
     <img src="https://user-images.githubusercontent.com/116676/171527153-75c4e467-e73c-4b09-a3b1-653330ea0e86.png" style="width: 180px" />
     <figcaption>Cricut Personal with the main PCB exposed</figcaption>
   </figure>
-</aside>
+</div>
 
 The Cricut Personal is a low end Cricut unit that accepts 6"x12" cutting mats. Here's an idea of what one of these devices has under the hood:
 
