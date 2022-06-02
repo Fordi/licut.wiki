@@ -18,4 +18,4 @@ Recv: 06 00 14 00 02 00 22
 * Then the Cricut will respond with a line similar to the Recv: bytes above.
 * Add it to the [Firmware version] page.
 
-Thanks! Please check out all of the information we have to offer [Main Page](./Main-Page)
+Thanks! Please check out all of the information we have to offer on the [Main Page](./Home)
