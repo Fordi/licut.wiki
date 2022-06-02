@@ -42,7 +42,7 @@ Help document model behavioral differences [Cricut Cutting Standard](https://git
 
 # Programming
 
- * [Setting Up Libcutter](https://github.com/Fordi/licut/wiki/Setting-Up-Libcutter)
+ * [Setting Up Libcutter](https://github.com/vangdfang/libcutter#building-for-linuxunixmac)
  * [CSharp](https://github.com/Fordi/licut/wiki/CSharp)
  * [Python](https://github.com/Fordi/licut/wiki/Python)
  * [C Linux](https://github.com/Fordi/licut/wiki/C-Linux)
