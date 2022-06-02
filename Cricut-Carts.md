@@ -6,11 +6,7 @@ The Cartridge socket isn't keyed, but it is mirrored so you can stick a cartridg
 
 The "George and Basic Shapes" cartridge hack was one of the first Cricut hacks out there. This is the cartridge that comes with all new Cricuts is actually just a PCB with a few shorted pins, meaning that you can easily reproduce this cartridge by shorting a couple of the pins on the socket, or on the socket ribbon connector itself.
 
-![image](https://user-images.githubusercontent.com/116676/171528569-3a351b36-9060-428f-b349-e3ae35cec8f5.png)
-
-![image](https://user-images.githubusercontent.com/116676/171528580-fedf8b4c-09f4-475a-9c1f-50fec9c8c641.png)
-
-![image](https://user-images.githubusercontent.com/116676/171528584-1d858e83-0291-4b51-a3fc-129169925527.png)
+![image](https://user-images.githubusercontent.com/116676/171528569-3a351b36-9060-428f-b349-e3ae35cec8f5.png) ![image](https://user-images.githubusercontent.com/116676/171528580-fedf8b4c-09f4-475a-9c1f-50fec9c8c641.png) ![image](https://user-images.githubusercontent.com/116676/171528584-1d858e83-0291-4b51-a3fc-129169925527.png)
 
 George and Shapes was the first Cricut cartridge and is actually a key to access the built in designs and not the cartridge. That's why it's so easy to create one. The remaining cartridges use an Atmel cartridge that specializes in encryption. All the designs are stored encrypted to make straight copies and dumps look like giberish. Bill D
 
