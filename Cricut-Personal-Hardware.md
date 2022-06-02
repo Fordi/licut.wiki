@@ -1,6 +1,6 @@
 # Cricut Personal Hardware
 
-![Cricut Personal with a cartridge loaded](https://user- images.githubusercontent.com/116676/171527785-e1ed7659-52a3-4d69-bd62-117b594b793c.png)  
+![Cricut Personal with a cartridge loaded](https://user-images.githubusercontent.com/116676/171527785-e1ed7659-52a3-4d69-bd62-117b594b793c.png)  
 Cricut Personal with a cartridge loaded (no keyboard mat placed)
 
 ![Cricut Personal with the main PCB exposed](https://user-images.githubusercontent.com/116676/171527153-75c4e467-e73c-4b09-a3b1-653330ea0e86.png)  
